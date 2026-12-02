@@ -7,7 +7,7 @@ Wobble is a cozy desktop pet you can look after throughout the day. Feed it, pla
 ## What you can do
 
 - **Care for Wobble:** manage hunger, happiness, energy, cleanliness, and boredom.
-- **Play together:** try four mini-games — Catch the Stars, Bubble Pop, Memory Match, and Color Splash.
+- **Play together:** try four mini-games - Catch the Stars, Bubble Pop, Memory Match, and Color Splash.
 - **Build your bond:** earn experience as you interact and unlock accessories.
 - **Make it yours:** dress Wobble up, adjust reminders and sounds, and choose whether it stays on top.
 - **Keep a desktop buddy:** use the small companion window alongside the main app.
