@@ -1,6 +1,6 @@
 # Wobble
-
-**A tiny desktop companion with a big personality.** 💗
+this is demo 
+**A tiny desktop companion with a big personality.** 
 
 Wobble is a cozy desktop pet you can look after throughout the day. Feed it, play little games, keep it clean, and watch its mood and bond level change as you spend time together.
 
